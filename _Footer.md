@@ -1,1 +1,0 @@
-What footer is?
