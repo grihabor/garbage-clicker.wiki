@@ -8,9 +8,19 @@ Garbage clicker wiki
 Типичные ошибки
 ---------------
 
-Не выбран Android SDK - 
+Не выбран Android SDK
+`````````````````````
 
 |sdk-image|
+
+Решение
+'''''''
+
+Посмотреть в файл Dockerfile_, там написано, какую api и build-tools использует автосборка
+
+.. _Dockerfile: https://github.com/grihabor/garbage-clicker/blob/5ebd32bcf7f6e212057c822066f6f0a152254691/Dockerfile#L28
+
+
 
 
 .. |sdk-image| image:: https://imagebin.ca/3tpkAfRInE5R
