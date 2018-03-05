@@ -1,4 +1,5 @@
-Welcome to the garbage-clicker wiki!
+Garbage clicker wiki
+====================
 
 `Рабочая идея`_
 
