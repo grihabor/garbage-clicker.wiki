@@ -8,6 +8,9 @@ Garbage clicker wiki
 Типичные ошибки
 ---------------
 
+Не выбран Android SDK - 
+
 |sdk-image|
+
 
 .. |sdk-image| image:: https://imagebin.ca/3tpkAfRInE5R
