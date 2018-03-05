@@ -7,3 +7,7 @@ Garbage clicker wiki
 
 Типичные ошибки
 ---------------
+
+|sdk-image|
+
+.. |sdk-image| image:: https://imagebin.ca/3tpkAfRInE5R
